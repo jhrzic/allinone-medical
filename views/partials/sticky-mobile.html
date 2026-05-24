@@ -1,0 +1,8 @@
+<div class="lg:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-slate-200 shadow-xl px-3 py-3 z-50 flex items-center gap-2">
+    <a href="tel:9544017797" class="flex-1 bg-[#0c2340] hover:bg-black text-white font-black text-center text-xs uppercase tracking-wider py-3.5 rounded-xl transition">
+        Call Now
+    </a>
+    <a href="<%= typeof stickyRequestHref !== 'undefined' ? stickyRequestHref : '/contact' %>" class="flex-1 bg-[#005ea6] hover:bg-blue-800 text-white font-black text-center text-xs uppercase tracking-wider py-3.5 rounded-xl transition">
+        <%= typeof stickyRequestLabel !== 'undefined' ? stickyRequestLabel : 'Request Equipment' %>
+    </a>
+</div>

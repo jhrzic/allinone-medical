@@ -1,0 +1,53 @@
+<%- include('partials/head.html', { pageTitle: 'Contact & Request Equipment | All In One Medical Group', metaDescription: 'Contact All In One Medical Group for portable oxygen, hospital equipment, mobility aids, and discharge support across Miami-Dade, Broward, and Palm Beach.' }) %>
+<%- include('partials/header.html') %>
+
+<main class="flex-grow max-w-7xl mx-auto px-6 py-16 lg:py-24">
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+        <div class="lg:col-span-5 space-y-8">
+            <div class="space-y-4">
+                <span class="text-xs font-bold uppercase tracking-widest text-blue-600 bg-blue-50 px-3 py-1 rounded-full border border-blue-200">Contact</span>
+                <h1 class="text-4xl font-black text-[#0c2340] uppercase tracking-tight">Contact / Request Equipment</h1>
+                <p class="text-sm text-slate-500 normal-case leading-relaxed">Reach our South Florida team for equipment requests, travel oxygen planning, hospital discharge support, and availability questions.</p>
+            </div>
+            <div class="space-y-4">
+                <div class="p-6 bg-white border border-slate-200/80 rounded-2xl shadow-sm">
+                    <p class="text-[10px] font-black uppercase text-slate-400 tracking-wider mb-1">Phone</p>
+                    <a href="tel:9544017797" class="text-xl font-black text-[#005ea6]">(954) 401-7797</a>
+                    <p class="text-xs text-slate-500 mt-2 normal-case">Call for equipment support or urgent requests.</p>
+                </div>
+                <div class="p-6 bg-white border border-slate-200/80 rounded-2xl shadow-sm">
+                    <p class="text-[10px] font-black uppercase text-slate-400 tracking-wider mb-1">Fax</p>
+                    <p class="text-lg font-bold text-[#0c2340]">(954) 212-2827</p>
+                </div>
+                <div class="p-6 bg-white border border-slate-200/80 rounded-2xl shadow-sm">
+                    <p class="text-[10px] font-black uppercase text-slate-400 tracking-wider mb-1">Service Area</p>
+                    <p class="text-sm text-slate-600 normal-case">Miami-Dade, Broward, and Palm Beach counties</p>
+                </div>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-3 font-bold uppercase text-xs tracking-wider">
+                <a href="tel:9544017797" class="bg-[#0c2340] hover:bg-black text-white px-8 py-4 rounded-xl text-center transition">Call Now</a>
+                <a href="/hospital-discharge-support" class="bg-[#005ea6] hover:bg-blue-700 text-white px-8 py-4 rounded-xl text-center transition">Submit Referral</a>
+            </div>
+        </div>
+
+        <div class="lg:col-span-7 bg-white p-8 rounded-2xl border border-slate-200/80 shadow-sm">
+            <h2 class="text-xl font-black text-[#0c2340] uppercase tracking-tight mb-6">Request Equipment</h2>
+            <form action="/api/request-intake" method="POST" class="space-y-5 text-xs font-bold text-slate-700">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div><label class="block mb-1.5 uppercase tracking-wider">Name</label><input type="text" name="plannerName" required class="w-full p-3.5 bg-slate-50 border border-slate-200/80 rounded-xl font-medium focus:outline-none focus:border-blue-500 font-sans tracking-normal text-slate-600"></div>
+                    <div><label class="block mb-1.5 uppercase tracking-wider">Phone</label><input type="tel" name="patientPhone" required class="w-full p-3.5 bg-slate-50 border border-slate-200/80 rounded-xl font-medium focus:outline-none focus:border-blue-500 font-sans tracking-normal text-slate-600"></div>
+                </div>
+                <div><label class="block mb-1.5 uppercase tracking-wider">Email</label><input type="email" name="email" class="w-full p-3.5 bg-slate-50 border border-slate-200/80 rounded-xl font-medium focus:outline-none focus:border-blue-500 font-sans tracking-normal text-slate-600"></div>
+                <div><label class="block mb-1.5 uppercase tracking-wider">Equipment Needed</label><input type="text" name="equipment" class="w-full p-3.5 bg-slate-50 border border-slate-200/80 rounded-xl font-medium focus:outline-none focus:border-blue-500 font-sans tracking-normal text-slate-600" placeholder="Portable oxygen, hospital bed, wheelchair, etc."></div>
+                <div><label class="block mb-1.5 uppercase tracking-wider">Delivery Location, Needed By Date &amp; Notes</label><textarea name="insuranceNotes" rows="4" required class="w-full p-3.5 bg-slate-50 border border-slate-200/80 rounded-xl font-medium focus:outline-none focus:border-blue-500 font-sans normal-case tracking-normal text-slate-600"></textarea></div>
+                <p class="text-[11px] text-slate-400 font-medium normal-case leading-relaxed">Do not submit sensitive medical information through this open web form. For urgent needs, call directly.</p>
+                <button type="submit" class="w-full bg-[#005ea6] hover:bg-blue-700 text-white py-4 rounded-xl uppercase tracking-wider font-black transition">Submit Request</button>
+            </form>
+        </div>
+    </div>
+
+</main>
+
+<%- include('partials/site-chrome.html', { stickyRequestHref: 'tel:9544017797', stickyRequestLabel: 'Call Now' }) %>
+<%- include('partials/close.html') %>

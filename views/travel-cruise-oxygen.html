@@ -1,0 +1,111 @@
+<%- include('partials/head.html', { pageTitle: 'Travel & Cruise Oxygen Support South Florida | All In One Medical Group', metaDescription: 'Travel with oxygen support planned before you arrive. Portable oxygen for flights, cruises, hotels, and vacations across Miami-Dade, Broward, and Palm Beach.' }) %>
+<%- include('partials/header.html') %>
+
+<main class="flex-grow w-full">
+
+    <section class="max-w-7xl mx-auto px-6 py-16 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 space-y-6">
+            <span class="text-xs font-bold uppercase tracking-widest text-blue-600 bg-blue-50 px-3 py-1 rounded-full border border-blue-200">Travel &amp; Cruise</span>
+            <h1 class="text-4xl lg:text-5xl font-black text-[#0c2340] uppercase tracking-tight leading-tight">Travel With Oxygen Support Planned Before You Arrive</h1>
+            <p class="text-slate-500 text-lg leading-relaxed normal-case">Portable oxygen support for flights, cruises, hotels, and vacations across South Florida. We help coordinate rental timing, battery options, and delivery details so you can travel with more confidence.</p>
+            <div class="flex flex-col sm:flex-row gap-4 font-bold uppercase text-xs tracking-wider pt-2">
+                <a href="#travel-form" class="bg-[#005ea6] hover:bg-blue-700 text-white px-8 py-4 rounded-xl text-center transition">Plan Travel Oxygen</a>
+                <a href="tel:9544017797" class="bg-[#0c2340] hover:bg-black text-white px-8 py-4 rounded-xl text-center transition">Call Now</a>
+            </div>
+        </div>
+        <div class="lg:col-span-5">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=600&q=80" alt="Travel planning with oxygen support" class="w-full h-80 object-cover rounded-2xl shadow-sm border border-slate-200/80">
+        </div>
+    </section>
+
+    <section class="bg-white border-y border-slate-200/60 py-12">
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+            <div class="space-y-2 p-4"><span class="text-2xl block">✈️</span><p class="text-xs font-black text-[#0c2340] uppercase">Flight Planning</p></div>
+            <div class="space-y-2 p-4"><span class="text-2xl block">🚢</span><p class="text-xs font-black text-[#0c2340] uppercase">Cruise Support</p></div>
+            <div class="space-y-2 p-4"><span class="text-2xl block">🏨</span><p class="text-xs font-black text-[#0c2340] uppercase">Hotel Stays</p></div>
+            <div class="space-y-2 p-4"><span class="text-2xl block">🤝</span><p class="text-xs font-black text-[#0c2340] uppercase">Local Coordination</p></div>
+        </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-6 py-20 space-y-10">
+        <h2 class="text-3xl font-black text-[#0c2340] uppercase tracking-tight text-center">Travel Scenarios</h2>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+            <% ['Flights','Cruises','Hotels','Vacation Rentals','Family Visits','Events'].forEach(function(s) { %>
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm text-center">
+                <p class="text-sm font-black text-[#0c2340] uppercase tracking-tight"><%= s %></p>
+            </div>
+            <% }); %>
+        </div>
+    </section>
+
+    <section class="bg-slate-50 border-y border-slate-200/60 py-20">
+        <div class="max-w-6xl mx-auto px-6 space-y-12">
+            <h2 class="text-3xl font-black text-[#0c2340] uppercase tracking-tight text-center">How It Works</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white rounded-2xl p-6 border border-slate-200/80 text-center space-y-2"><span class="text-xl font-black text-blue-600">1</span><p class="text-xs font-black text-[#0c2340] uppercase">Share Travel Plans</p><p class="text-[11px] text-slate-500 normal-case">Dates, destination, airline or cruise details.</p></div>
+                <div class="bg-white rounded-2xl p-6 border border-slate-200/80 text-center space-y-2"><span class="text-xl font-black text-blue-600">2</span><p class="text-xs font-black text-[#0c2340] uppercase">Review Equipment Options</p><p class="text-[11px] text-slate-500 normal-case">Portable units and battery configurations.</p></div>
+                <div class="bg-white rounded-2xl p-6 border border-slate-200/80 text-center space-y-2"><span class="text-xl font-black text-blue-600">3</span><p class="text-xs font-black text-[#0c2340] uppercase">Coordinate Timing</p><p class="text-[11px] text-slate-500 normal-case">Rental dates and delivery details.</p></div>
+                <div class="bg-white rounded-2xl p-6 border border-slate-200/80 text-center space-y-2"><span class="text-xl font-black text-blue-600">4</span><p class="text-xs font-black text-[#0c2340] uppercase">Prepare for Your Trip</p><p class="text-[11px] text-slate-500 normal-case">Basic equipment guidance before you travel.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-6 py-20 space-y-8">
+        <h2 class="text-3xl font-black text-[#0c2340] uppercase tracking-tight">Travel-Ready Equipment Options</h2>
+        <p class="text-sm text-slate-500 normal-case max-w-3xl">Battery-operated portable concentrators, lightweight units, rental or purchase support, and delivery coordination. FAA-approved travel options may be available.</p>
+        <a href="/portable-oxygen-rentals" class="text-blue-600 font-bold text-xs uppercase tracking-wider">View Portable Oxygen Options &rarr;</a>
+    </section>
+
+    <section class="bg-blue-50 border-y border-blue-100 py-16">
+        <div class="max-w-3xl mx-auto px-6 space-y-6">
+            <h2 class="text-2xl font-black text-[#0c2340] uppercase tracking-tight text-center">Before You Travel Checklist</h2>
+            <ul class="space-y-3 text-sm text-slate-600 normal-case">
+                <li class="flex gap-2"><span class="text-blue-600 font-black">✓</span> Confirm airline or cruise requirements directly with your carrier</li>
+                <li class="flex gap-2"><span class="text-blue-600 font-black">✓</span> Plan batteries and chargers for your itinerary</li>
+                <li class="flex gap-2"><span class="text-blue-600 font-black">✓</span> Share hotel, port, or delivery details with our team</li>
+                <li class="flex gap-2"><span class="text-blue-600 font-black">✓</span> Request equipment early when possible</li>
+                <li class="flex gap-2"><span class="text-blue-600 font-black">✓</span> Keep our support number available for coordination questions</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="max-w-4xl mx-auto px-6 py-16 space-y-8">
+        <h2 class="text-2xl font-black text-[#0c2340] uppercase tracking-tight text-center">Travel FAQs</h2>
+        <div class="space-y-4">
+            <div class="bg-white border border-slate-200 rounded-xl p-6"><h3 class="text-sm font-black text-[#0c2340] uppercase">How should I plan portable oxygen for a cruise?</h3><p class="text-xs text-slate-500 mt-2 normal-case">Confirm cruise line requirements directly with your cruise provider. We help with planning support before and after your cruise, including port and hotel coordination.</p></div>
+            <div class="bg-white border border-slate-200 rounded-xl p-6"><h3 class="text-sm font-black text-[#0c2340] uppercase">Are battery-operated concentrators available?</h3><p class="text-xs text-slate-500 mt-2 normal-case">Yes. We can help review battery-operated portable options based on your travel needs.</p></div>
+            <div class="bg-white border border-slate-200 rounded-xl p-6"><h3 class="text-sm font-black text-[#0c2340] uppercase">Can you coordinate delivery near the cruise port?</h3><p class="text-xs text-slate-500 mt-2 normal-case">We help coordinate delivery details for PortMiami, Port Everglades, hotels, and nearby areas. See <a href="/cruise-oxygen-rental-miami" class="text-blue-600 underline">Cruise Oxygen Miami</a>.</p></div>
+        </div>
+    </section>
+
+    <section class="max-w-3xl mx-auto px-6 pb-8 text-center">
+        <h2 class="text-lg font-black text-[#0c2340] uppercase tracking-tight mb-4">Resources &amp; Guides</h2>
+        <a href="/resources" class="text-blue-600 font-bold text-xs uppercase tracking-wider">View Patient Guides &amp; Resources &rarr;</a>
+    </section>
+
+    <section id="travel-form" class="max-w-3xl mx-auto px-6 pb-20">
+        <div class="bg-white border border-slate-200/80 rounded-3xl p-8 sm:p-12 shadow-sm space-y-8">
+            <h2 class="text-2xl font-black text-[#0c2340] uppercase tracking-tight text-center">Travel Oxygen Request Form</h2>
+            <form action="/api/request-intake" method="POST" class="space-y-6 text-xs font-bold text-slate-700">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div><label class="block mb-1.5 uppercase tracking-wider">Name</label><input type="text" name="plannerName" required class="w-full bg-slate-50 border border-slate-200/80 p-3.5 rounded-xl font-medium focus:outline-none focus:border-blue-500 font-sans tracking-normal text-slate-600"></div>
+                    <div><label class="block mb-1.5 uppercase tracking-wider">Phone</label><input type="tel" name="patientPhone" required class="w-full bg-slate-50 border border-slate-200/80 p-3.5 rounded-xl font-medium focus:outline-none focus:border-blue-500 font-sans tracking-normal text-slate-600"></div>
+                </div>
+                <div><label class="block mb-1.5 uppercase tracking-wider">Email</label><input type="email" name="email" class="w-full bg-slate-50 border border-slate-200/80 p-3.5 rounded-xl font-medium focus:outline-none focus:border-blue-500 font-sans tracking-normal text-slate-600"></div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div><label class="block mb-1.5 uppercase tracking-wider">Travel Date</label><input type="date" name="travelDate" class="w-full bg-slate-50 border border-slate-200/80 p-3.5 rounded-xl font-medium focus:outline-none focus:border-blue-500 font-sans tracking-normal text-slate-600"></div>
+                    <div><label class="block mb-1.5 uppercase tracking-wider">Return Date</label><input type="date" name="returnDate" class="w-full bg-slate-50 border border-slate-200/80 p-3.5 rounded-xl font-medium focus:outline-none focus:border-blue-500 font-sans tracking-normal text-slate-600"></div>
+                </div>
+                <div><label class="block mb-1.5 uppercase tracking-wider">Destination, Hotel/Cruise/Airport Details, Delivery Location &amp; Equipment Needed</label><textarea name="insuranceNotes" rows="4" required placeholder="Airline, cruise line, hotel, port, equipment needs..." class="w-full bg-slate-50 border border-slate-200/80 p-3.5 rounded-xl font-medium focus:outline-none focus:border-blue-500 font-sans normal-case tracking-normal text-slate-600"></textarea></div>
+                <div class="p-5 bg-slate-50 border border-slate-200 rounded-xl text-slate-400 text-[11px] leading-relaxed normal-case font-medium">
+                    <strong class="text-slate-600 block font-black uppercase text-[10px] mb-1">Privacy Notice:</strong> Do not submit sensitive medical information through this form. For urgent travel needs, please call us directly.
+                </div>
+                <button type="submit" class="w-full bg-[#005ea6] hover:bg-blue-700 text-white font-black uppercase tracking-wider py-4 rounded-xl transition">Plan Travel Oxygen</button>
+            </form>
+        </div>
+    </section>
+
+</main>
+
+<%- include('partials/site-chrome.html', { stickyRequestHref: '#travel-form', stickyRequestLabel: 'Plan Travel Oxygen' }) %>
+<%- include('partials/close.html') %>

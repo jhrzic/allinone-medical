@@ -1,0 +1,62 @@
+<%- include('partials/head.html', { 
+    pageTitle: 'South Florida Service Areas | All In One Medical Group', 
+    metaDescription: 'Medical equipment rental and logistics coverage across Miami-Dade, Broward, and Palm Beach counties. Local delivery coordination for oxygen, hospital beds, and discharge support.' 
+}) %>
+<%- include('partials/header.html') %>
+
+<main class="max-w-6xl mx-auto px-6 py-16 lg:py-24 flex-grow w-full space-y-20">
+
+    <div class="max-w-3xl space-y-4">
+        <span class="text-xs font-bold uppercase tracking-widest text-blue-600 bg-blue-50 px-3 py-1 rounded-full border border-blue-200">Regional Deployment Matrix</span>
+        <h1 class="text-4xl lg:text-5xl font-black text-[#0c2340] uppercase tracking-tight leading-none">South Florida Service Areas</h1>
+        <p class="text-slate-500 text-lg leading-relaxed font-medium normal-case">
+            Portable oxygen fleets, home care equipment, and hospital discharge routing across Miami-Dade, Broward, and Palm Beach counties. Select your local hub below to review county-specific coordination details.
+        </p>
+    </div>
+
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white border border-slate-200/80 rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow space-y-4">
+            <span class="text-2xl">🌴</span>
+            <h2 class="text-lg font-black text-[#0c2340] uppercase tracking-tight">Miami-Dade County</h2>
+            <p class="text-xs text-slate-500 leading-relaxed normal-case">Miami, Hialeah, Coral Gables, Kendall, Doral, and PortMiami embarkation corridors.</p>
+            <ul class="space-y-2 text-xs font-bold uppercase tracking-wider">
+                <li><a href="/portable-oxygen-rental-miami" class="text-blue-600 hover:text-blue-800 transition">Portable Oxygen Miami &rarr;</a></li>
+                <li><a href="/hospital-bed-rental-hialeah" class="text-blue-600 hover:text-blue-800 transition">Hospital Bed Hialeah &rarr;</a></li>
+                <li><a href="/cruise-oxygen-rental-miami" class="text-blue-600 hover:text-blue-800 transition">Cruise Oxygen Miami &rarr;</a></li>
+            </ul>
+        </div>
+
+        <div class="bg-white border border-slate-200/80 rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow space-y-4">
+            <span class="text-2xl">🚢</span>
+            <h2 class="text-lg font-black text-[#0c2340] uppercase tracking-tight">Broward County</h2>
+            <p class="text-xs text-slate-500 leading-relaxed normal-case">Fort Lauderdale, Hollywood, Pompano Beach, Plantation, and Port Everglades terminal zones.</p>
+            <ul class="space-y-2 text-xs font-bold uppercase tracking-wider">
+                <li><a href="/medical-equipment-rental-broward" class="text-blue-600 hover:text-blue-800 transition">Medical Equipment Broward &rarr;</a></li>
+                <li><a href="/hospital-discharge-support" class="text-blue-600 hover:text-blue-800 transition">Discharge Support Desk &rarr;</a></li>
+            </ul>
+        </div>
+
+        <div class="bg-white border border-slate-200/80 rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow space-y-4">
+            <span class="text-2xl">🏖️</span>
+            <h2 class="text-lg font-black text-[#0c2340] uppercase tracking-tight">Palm Beach County</h2>
+            <p class="text-xs text-slate-500 leading-relaxed normal-case">West Palm Beach, Boca Raton, Delray Beach, Jupiter, and Wellington recovery corridors.</p>
+            <ul class="space-y-2 text-xs font-bold uppercase tracking-wider">
+                <li><a href="/oxygen-concentrator-rental-palm-beach" class="text-blue-600 hover:text-blue-800 transition">Oxygen Concentrator Palm Beach &rarr;</a></li>
+                <li><a href="/contact" class="text-blue-600 hover:text-blue-800 transition">Request Equipment &rarr;</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="bg-[#0c2340] rounded-2xl p-10 text-center text-white space-y-5">
+        <h2 class="text-2xl font-black uppercase tracking-tight">Need a County Routing Check?</h2>
+        <p class="text-sm text-slate-300 max-w-xl mx-auto leading-relaxed normal-case">Call intake to confirm fleet availability and delivery windows for your South Florida address. Do not submit highly sensitive medical histories through open web forms.</p>
+        <div class="flex flex-col sm:flex-row justify-center gap-3 font-bold uppercase text-xs tracking-wider">
+            <a href="tel:9544017797" class="bg-[#005ea6] hover:bg-blue-700 text-white px-8 py-4 rounded-xl transition">📞 Call Intake</a>
+            <a href="/contact" class="border border-slate-500 hover:border-white text-white px-8 py-4 rounded-xl transition">Request Equipment</a>
+        </div>
+    </section>
+
+</main>
+
+<%- include('partials/site-chrome.html') %>
+<%- include('partials/close.html') %>

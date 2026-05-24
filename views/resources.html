@@ -1,0 +1,55 @@
+<%- include('partials/head.html', { pageTitle: 'Educational Resources | All In One Medical Group', metaDescription: 'South Florida medical equipment resources, county service guides, FAA oxygen travel notes, and local rental landing pages across Miami-Dade, Broward, and Palm Beach.' }) %>
+<%- include('partials/header.html') %>
+
+<main class="max-w-4xl mx-auto px-6 py-16 space-y-16">
+    <div class="space-y-4">
+        <span class="text-xs font-bold uppercase tracking-widest text-blue-600 bg-blue-50 px-3 py-1 rounded-full border border-blue-200">SEO Hub Anchor</span>
+        <h1 class="text-4xl font-black text-[#0c2340] uppercase tracking-tight">Patient Guides &amp; Resources</h1>
+        <p class="text-slate-500 leading-relaxed normal-case">Operational guidance for setting up, handling, and maintaining medical equipment safely at home or in transit across South Florida counties.</p>
+    </div>
+
+    <section class="space-y-4">
+        <h2 class="text-sm font-black text-[#0c2340] uppercase tracking-tight">Core Knowledge Base</h2>
+        <div class="space-y-4">
+            <div class="bg-white p-6 border border-slate-200/80 rounded-xl shadow-sm">
+                <h3 class="font-bold text-[#0c2340]">How do I verify a unit is FAA-approved?</h3>
+                <p class="text-xs text-slate-500 mt-2 leading-relaxed normal-case">All rental travel units feature the manufacturer's label stating SFAR 106 compliance. Our desk can help map battery configurations to your airline requirements.</p>
+            </div>
+            <div class="bg-white p-6 border border-slate-200/80 rounded-xl shadow-sm">
+                <h3 class="font-bold text-[#0c2340]">What locations do you service for equipment setups?</h3>
+                <p class="text-xs text-slate-500 mt-2 leading-relaxed normal-case">Delivery technicians coordinate requests across Miami-Dade, Broward, and Palm Beach counties. Call intake for current routing windows.</p>
+            </div>
+            <a href="/faqs" class="inline-flex text-blue-600 font-bold text-xs uppercase tracking-wider hover:text-blue-800 transition">View full FAQ grid &rarr;</a>
+        </div>
+    </section>
+
+    <section class="space-y-6">
+        <h2 class="text-sm font-black text-[#0c2340] uppercase tracking-tight">Local Service Landing Pages</h2>
+        <p class="text-sm text-slate-500 normal-case">County and city-specific equipment coordination pages for structural crawling and localized intake routing.</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <a href="/portable-oxygen-rental-miami" class="bg-white border border-slate-200/80 rounded-xl p-5 shadow-sm hover:shadow-md transition-shadow">
+                <h3 class="font-black text-[#0c2340] text-sm uppercase tracking-tight">Portable Oxygen Rental Miami</h3>
+                <p class="text-xs text-slate-500 mt-2 normal-case">Miami-Dade POC fleet and travel battery configurations.</p>
+            </a>
+            <a href="/medical-equipment-rental-broward" class="bg-white border border-slate-200/80 rounded-xl p-5 shadow-sm hover:shadow-md transition-shadow">
+                <h3 class="font-black text-[#0c2340] text-sm uppercase tracking-tight">Medical Equipment Rental Broward</h3>
+                <p class="text-xs text-slate-500 mt-2 normal-case">Home care DME catalog across Broward County corridors.</p>
+            </a>
+            <a href="/hospital-bed-rental-hialeah" class="bg-white border border-slate-200/80 rounded-xl p-5 shadow-sm hover:shadow-md transition-shadow">
+                <h3 class="font-black text-[#0c2340] text-sm uppercase tracking-tight">Hospital Bed Rental Hialeah</h3>
+                <p class="text-xs text-slate-500 mt-2 normal-case">Full-electric bed frames for northwest Miami-Dade households.</p>
+            </a>
+            <a href="/cruise-oxygen-rental-miami" class="bg-white border border-slate-200/80 rounded-xl p-5 shadow-sm hover:shadow-md transition-shadow">
+                <h3 class="font-black text-[#0c2340] text-sm uppercase tracking-tight">Cruise Oxygen Rental Miami</h3>
+                <p class="text-xs text-slate-500 mt-2 normal-case">PortMiami and Port Everglades embarkation logistics.</p>
+            </a>
+            <a href="/oxygen-concentrator-rental-palm-beach" class="bg-white border border-slate-200/80 rounded-xl p-5 shadow-sm hover:shadow-md transition-shadow sm:col-span-2">
+                <h3 class="font-black text-[#0c2340] text-sm uppercase tracking-tight">Oxygen Concentrator Rental Palm Beach</h3>
+                <p class="text-xs text-slate-500 mt-2 normal-case">Stationary and portable oxygen systems across Palm Beach County.</p>
+            </a>
+        </div>
+    </section>
+</main>
+
+<%- include('partials/site-chrome.html') %>
+<%- include('partials/close.html') %>

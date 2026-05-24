@@ -1,0 +1,55 @@
+<%- include('partials/head.html', { pageTitle: 'CPAP & BiPAP Equipment Support South Florida | All In One Medical Group', metaDescription: 'CPAP and BiPAP equipment support and respiratory supplies coordination across Miami-Dade, Broward, and Palm Beach. Request equipment today.' }) %>
+<%- include('partials/header.html') %>
+
+<main class="flex-grow w-full">
+
+    <section class="max-w-7xl mx-auto px-6 py-16 lg:py-20">
+        <div class="max-w-3xl space-y-6">
+            <span class="text-xs font-bold uppercase tracking-widest text-blue-600 bg-blue-50 px-3 py-1 rounded-full border border-blue-200">Respiratory Sleep Equipment</span>
+            <h1 class="text-4xl lg:text-5xl font-black text-[#0c2340] uppercase tracking-tight leading-tight">CPAP &amp; BiPAP Equipment Support</h1>
+            <p class="text-slate-500 text-lg leading-relaxed normal-case">Respiratory sleep equipment support and supplies coordination for home use and travel across South Florida. We help review availability and coordinate delivery details.</p>
+            <div class="flex flex-col sm:flex-row gap-4 font-bold uppercase text-xs tracking-wider pt-2">
+                <a href="#request-form" class="bg-[#005ea6] hover:bg-blue-700 text-white px-8 py-4 rounded-xl text-center transition">Request Equipment</a>
+                <a href="tel:9544017797" class="bg-[#0c2340] hover:bg-black text-white px-8 py-4 rounded-xl text-center transition">Call Now</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-6 pb-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl p-8 border border-slate-200/80 shadow-sm space-y-3"><span class="text-2xl">😴</span><h3 class="text-lg font-black text-[#0c2340] uppercase">CPAP Devices</h3><p class="text-xs text-slate-500 normal-case">Home and travel CPAP equipment support.</p></div>
+        <div class="bg-white rounded-2xl p-8 border border-slate-200/80 shadow-sm space-y-3"><span class="text-2xl">🫁</span><h3 class="text-lg font-black text-[#0c2340] uppercase">BiPAP Equipment</h3><p class="text-xs text-slate-500 normal-case">Bi-level respiratory equipment coordination.</p></div>
+        <div class="bg-white rounded-2xl p-8 border border-slate-200/80 shadow-sm space-y-3"><span class="text-2xl">🔌</span><h3 class="text-lg font-black text-[#0c2340] uppercase">Supplies &amp; Accessories</h3><p class="text-xs text-slate-500 normal-case">Masks, tubing, filters, and related supplies.</p></div>
+    </section>
+
+    <section class="bg-slate-50 border-y border-slate-200/60 py-16">
+        <div class="max-w-3xl mx-auto px-6 text-center space-y-4">
+            <h2 class="text-2xl font-black text-[#0c2340] uppercase">Delivery Coordination</h2>
+            <p class="text-sm text-slate-500 normal-case">Our team helps coordinate delivery timing and basic equipment guidance. This is not a substitute for clinical care or prescription management.</p>
+        </div>
+    </section>
+
+    <section class="max-w-4xl mx-auto px-6 py-16 space-y-6">
+        <h2 class="text-xl font-black text-[#0c2340] uppercase text-center">Common Questions</h2>
+        <div class="bg-white border border-slate-200 rounded-xl p-6"><h3 class="text-sm font-black text-[#0c2340] uppercase">Can I get CPAP equipment for travel?</h3><p class="text-xs text-slate-500 mt-2 normal-case">Portable CPAP options may be available. Contact us to review travel-friendly equipment and coordination options.</p></div>
+        <div class="bg-white border border-slate-200 rounded-xl p-6"><h3 class="text-sm font-black text-[#0c2340] uppercase">Do you provide supplies?</h3><p class="text-xs text-slate-500 mt-2 normal-case">We can help coordinate supplies and accessories based on availability. Call or submit a request for details.</p></div>
+    </section>
+
+    <section id="request-form" class="max-w-3xl mx-auto px-6 pb-20">
+        <div class="bg-white border border-slate-200/80 rounded-3xl p-8 sm:p-12 shadow-sm space-y-8">
+            <h2 class="text-2xl font-black text-[#0c2340] uppercase tracking-tight text-center">Request Equipment</h2>
+            <form action="/api/request-intake" method="POST" class="space-y-6 text-xs font-bold text-slate-700">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div><label class="block mb-1.5 uppercase tracking-wider">Name</label><input type="text" name="plannerName" required class="w-full bg-slate-50 border border-slate-200/80 p-3.5 rounded-xl font-medium focus:outline-none focus:border-blue-500 font-sans tracking-normal text-slate-600"></div>
+                    <div><label class="block mb-1.5 uppercase tracking-wider">Phone</label><input type="tel" name="patientPhone" required class="w-full bg-slate-50 border border-slate-200/80 p-3.5 rounded-xl font-medium focus:outline-none focus:border-blue-500 font-sans tracking-normal text-slate-600"></div>
+                </div>
+                <div><label class="block mb-1.5 uppercase tracking-wider">Equipment Needed &amp; Delivery Location</label><textarea name="insuranceNotes" rows="4" required class="w-full bg-slate-50 border border-slate-200/80 p-3.5 rounded-xl font-medium focus:outline-none focus:border-blue-500 font-sans normal-case tracking-normal text-slate-600"></textarea></div>
+                <div class="p-5 bg-slate-50 border border-slate-200 rounded-xl text-slate-400 text-[11px] leading-relaxed normal-case font-medium"><strong class="text-slate-600 block font-black uppercase text-[10px] mb-1">Privacy Notice:</strong> Do not submit sensitive medical information through this form.</div>
+                <button type="submit" class="w-full bg-[#005ea6] hover:bg-blue-700 text-white font-black uppercase tracking-wider py-4 rounded-xl transition">Submit Request</button>
+            </form>
+        </div>
+    </section>
+
+</main>
+
+<%- include('partials/site-chrome.html') %>
+<%- include('partials/close.html') %>

@@ -1,0 +1,47 @@
+<%- include('partials/head.html', { 
+    pageTitle: typeof pageTitle !== 'undefined' ? pageTitle : (serviceName + ' in ' + cityName + ' FL | All In One Medical Group'), 
+    metaDescription: typeof metaDescription !== 'undefined' ? metaDescription : ('Find trusted local ' + serviceName + ' configurations and support across ' + cityName + ' hubs. Responsive delivery coordination.') 
+}) %>
+
+<%- include('partials/header.html') %>
+
+<main class="flex-grow">
+    <section class="bg-gradient-to-b from-white to-slate-50 border-b border-slate-200/60 py-16 lg:py-24">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 space-y-6 text-left">
+                <span class="text-blue-600 font-bold uppercase tracking-widest text-xs block bg-blue-50 border border-blue-100 px-3 py-1 rounded-full w-fit"><%= cityName %> Regional Support Node</span>
+                <h1 class="text-4xl lg:text-5xl font-black text-[#0c2340] uppercase tracking-tight leading-none">
+                    <%= serviceName %> in <%= cityName %> Managed with Care
+                </h1>
+                <p class="text-base sm:text-lg text-slate-500 leading-relaxed max-w-2xl font-medium normal-case">
+                    Rent local care options for family travel, residential home use, or urgent recovery requirements. Our team helps coordinate matching equipment availability, timing, and regional logistics details directly to your <%= cityName %> location.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 font-bold uppercase text-xs tracking-wider pt-2">
+                    <a href="/contact" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-xl text-center shadow-md transition">Request <%= cityName %> Setup</a>
+                    <a href="tel:9544017797" class="bg-slate-900 hover:bg-black text-white px-8 py-4 rounded-xl text-center shadow-md transition">📞 Call Now</a>
+                </div>
+            </div>
+            
+            <div class="lg:col-span-5 bg-white border border-slate-200 rounded-2xl p-8 shadow-sm space-y-6">
+                <h3 class="text-sm font-black text-[#0c2340] uppercase tracking-tight border-b border-slate-100 pb-3">Local Logistics Playbook</h3>
+                <ol class="space-y-4 text-xs font-semibold text-slate-600">
+                    <li class="flex gap-3"><span class="text-blue-600 font-black">1.</span> Specify your exact home address, resort, or transit hub terminal in <%= cityName %>.</li>
+                    <li class="flex gap-3"><span class="text-blue-600 font-black">2.</span> Our dispatch specialists check real-time regional fleet staging levels.</li>
+                    <li class="flex gap-3"><span class="text-blue-600 font-black">3.</span> We execute arrival timing loops and provide basic on-site hardware overviews.</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-4xl mx-auto px-6 py-16 space-y-8">
+        <div class="space-y-4">
+            <h2 class="text-2xl font-black text-[#0c2340] uppercase tracking-tight">Serving <%= cityName %> Residents and Visitors</h2>
+            <p class="text-sm sm:text-base text-slate-500 leading-relaxed font-medium normal-case">
+                Navigating short-term care logistics or setting up trip itineraries around the <%= cityName %> area can feel stressful. We remove that friction by offering direct, straightforward communication and reliable fleet access. Every specialized hardware allocation includes baseline operational safety run-throughs to ensure local caregivers and travelers are completely prepared.
+            </p>
+        </div>
+    </section>
+</main>
+
+<%- include('partials/site-chrome.html') %>
+<%- include('partials/close.html') %>

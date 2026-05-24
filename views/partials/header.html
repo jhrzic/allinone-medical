@@ -1,0 +1,30 @@
+    <div class="bg-[#0c2340] text-white text-xs py-2.5 px-4 font-medium tracking-wide flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2">
+        <div class="text-[#0c2340] sr-only">allinone-medical.com — South Florida medical equipment rental and support</div>
+        <div>📍 Serving Miami-Dade, Broward &amp; Palm Beach</div>
+        <div>📞 <a href="tel:9544017797" class="underline font-bold text-teal-300 hover:text-teal-200">(954) 401-7797</a></div>
+    </div>
+
+    <header class="bg-white shadow-sm sticky top-0 z-50 border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-[4.5rem] flex flex-wrap justify-between items-center gap-3 py-3">
+            <a href="/" class="text-lg font-black tracking-tighter text-[#0c2340] leading-none shrink-0">
+                ALL IN ONE <span class="text-xs block font-bold text-slate-500 tracking-normal">MEDICAL GROUP LLC</span>
+            </a>
+            <nav class="hidden xl:flex flex-wrap items-center gap-x-5 gap-y-2 text-[10px] font-bold uppercase tracking-wider text-slate-600">
+                <a href="/" class="<%= activeNav === 'home' ? 'text-[#005ea6] border-b-2 border-[#005ea6] pb-0.5' : 'hover:text-[#005ea6] transition' %>">Home</a>
+                <a href="/portable-oxygen-rentals" class="<%= activeNav === 'portable' ? 'text-[#005ea6] border-b-2 border-[#005ea6] pb-0.5' : 'hover:text-[#005ea6] transition' %>">Portable Oxygen</a>
+                <a href="/travel-cruise-oxygen" class="<%= activeNav === 'travel' ? 'text-[#005ea6] border-b-2 border-[#005ea6] pb-0.5' : 'hover:text-[#005ea6] transition' %>">Travel &amp; Cruise</a>
+                <a href="/mobility-equipment" class="<%= activeNav === 'mobility' ? 'text-[#005ea6] border-b-2 border-[#005ea6] pb-0.5' : 'hover:text-[#005ea6] transition' %>">Mobility</a>
+                <a href="/cpap-bipap" class="<%= activeNav === 'cpap' ? 'text-[#005ea6] border-b-2 border-[#005ea6] pb-0.5' : 'hover:text-[#005ea6] transition' %>">CPAP &amp; BiPAP</a>
+                <a href="/hospital-equipment" class="<%= activeNav === 'hospital-equip' ? 'text-[#005ea6] border-b-2 border-[#005ea6] pb-0.5' : 'hover:text-[#005ea6] transition' %>">Hospital Equipment</a>
+                <a href="/hospital-discharge-support" class="<%= activeNav === 'discharge' ? 'text-[#005ea6] border-b-2 border-[#005ea6] pb-0.5' : 'hover:text-[#005ea6] transition' %>">Discharge Support</a>
+                <a href="/service-areas" class="<%= activeNav === 'areas' ? 'text-[#005ea6] border-b-2 border-[#005ea6] pb-0.5' : 'hover:text-[#005ea6] transition' %>">Service Areas</a>
+                <a href="/resources" class="<%= activeNav === 'resources' ? 'text-[#005ea6] border-b-2 border-[#005ea6] pb-0.5' : 'hover:text-[#005ea6] transition' %>">Resources / FAQs</a>
+                <a href="/about" class="<%= activeNav === 'about' ? 'text-[#005ea6] border-b-2 border-[#005ea6] pb-0.5' : 'hover:text-[#005ea6] transition' %>">About</a>
+                <a href="/contact" class="<%= activeNav === 'contact' ? 'text-[#005ea6] border-b-2 border-[#005ea6] pb-0.5' : 'hover:text-[#005ea6] transition' %>">Contact</a>
+            </nav>
+            <div class="flex items-center gap-2 shrink-0">
+                <a href="tel:9544017797" class="hidden sm:inline-flex items-center justify-center border-2 border-[#c5a028] text-[#0c2340] bg-amber-50 hover:bg-amber-100 font-bold text-[10px] uppercase tracking-wider px-3 py-2.5 rounded-lg transition">Call Now</a>
+                <a href="/contact" class="inline-flex items-center justify-center bg-[#005ea6] hover:bg-blue-800 text-white font-bold text-[10px] uppercase tracking-wider px-3 py-2.5 rounded-lg transition shadow-sm">Request Equipment</a>
+            </div>
+        </div>
+    </header>
